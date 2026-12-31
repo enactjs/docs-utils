@@ -2,6 +2,10 @@
 
 The following is a curated list of changes in the Enact docs-utils module, newest changes on the top.
 
+## [0.5.1] - 2026-12-31
+
+- Updated dependencies.
+
 ## [0.5.0] - 2026-07-06
 
 - Updated scripts to match the Astro Docs structure.
