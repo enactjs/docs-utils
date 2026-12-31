@@ -1,7 +1,7 @@
 {
   "name": "@enact/docs-utils",
   "description": "Utilities for parsing and validating JSDoc in Enact projects",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "engines": {
     "node": "^18.18.0 || ^20.9.0 || >=21.1.0"
   },
@@ -37,7 +37,7 @@
     "chalk": "^5.6.2",
     "documentation": "^14.0.3",
     "elasticlunr": "^0.9.5",
-    "jsonata": "^2.2.1",
+    "jsonata": "^2.3.3",
     "jsonfile": "^6.2.1",
     "minimist": "^1.2.8",
     "mkdirp": "^3.0.1",
@@ -52,6 +52,6 @@
   "devDependencies": {
     "@stylistic/eslint-plugin-js": "^4.4.1",
     "eslint": "^9.39.1",
-    "globals": "^17.6.0"
+    "globals": "^17.15.1"
   }
 }
